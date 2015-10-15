@@ -1,4 +1,7 @@
 The root url for all api is : /api
+
+***
+
 /planets - Planet WebService
 * GET : Planets list
        
