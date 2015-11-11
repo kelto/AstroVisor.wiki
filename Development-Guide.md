@@ -1,5 +1,3 @@
-This page describes the intricacies of DocdokuPLM development.
-
 ## Code Convention
 
 To know the AstroVisor project coding convention look at [Code Convention](Code Convention).
