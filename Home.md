@@ -1,4 +1,4 @@
-# Welcome to the AstroVisor Project wiki
+# Welcome to the AstroVisor Project
 
 ## What is AstroVisor ?
 
