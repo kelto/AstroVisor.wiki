@@ -216,7 +216,7 @@ the try-catch statement should have the following format :
 ## Naming convention
 
 ###Package
-The prefix of a unique package name is always written in all-lowercase ASCII letters and should be one of the top-level domain names, currently com, edu, gov, mil, net, org, or one of the English two-letter codes identifying countries as specified in ISO Standard 3166, 1981.
+The prefix of a unique package name is always written in all-lowercase ASCII letters.
 
 ###Class
 Class names should be nouns, in mixed case with the first letter of each internal word capitalized. Try to keep your class names simple and descriptive. Use whole words-avoid acronyms and abbreviations (unless the abbreviation is much more widely used than the long form, such as URL or HTML).
